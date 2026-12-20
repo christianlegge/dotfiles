@@ -59,4 +59,5 @@ hl.on("hyprland.start", function()
 		gtk-launch firefox
 	]])
 
+	hl.exec_cmd("sleep 60 && anacron -s")
 end)
