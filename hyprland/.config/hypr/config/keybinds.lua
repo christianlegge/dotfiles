@@ -7,6 +7,8 @@ function notify(str)
 	-- notif.resume()
 end
 
+hl.bind("SUPER + R", hl.dsp.exec_cmd("notify-send 'Test command' 'This is a test command. Lorem ipsum dolor sit amet. Lots of lots of lots of lots of lots of text.' --app-icon /home/christian/Pictures/clock.svg"))
+
 function toggleVisible(winclass, launch)
 	local currentWorkspace = hl.get_active_workspace()
 	local win = hl.get_windows({ class = winclass })[1]
