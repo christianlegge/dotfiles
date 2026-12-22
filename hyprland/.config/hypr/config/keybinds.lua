@@ -7,7 +7,7 @@ function notify(str)
 	-- notif.resume()
 end
 
-hl.bind("SUPER + R", hl.dsp.exec_cmd("makoctl restore"))
+hl.bind("SUPER + R", hl.dsp.exec_cmd("makoctl reload && makoctl restore"))
 
 function toggleVisible(winclass, launch)
 	local currentWorkspace = hl.get_active_workspace()
